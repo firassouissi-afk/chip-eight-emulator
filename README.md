@@ -31,6 +31,8 @@ Map the CHIP-8 keypad to `1-4`, `Q-R`, `A-F`, and `Z-V` as shown in the window t
 
 The emulator fetches two-byte opcodes from memory, decodes their fields, and updates VM state. Timers tick at 60 Hz; drawing uses XOR semantics on the monochrome framebuffer.
 
+The included ROM is original and dedicated to the public domain; see [assets/README.md](assets/README.md).
+
 ## Project structure
 
 ```text
